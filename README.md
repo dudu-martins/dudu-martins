@@ -35,8 +35,8 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=dudu-martins&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dudu-martins&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=dudu-martins&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
