@@ -24,12 +24,12 @@
 <!--RECENT_REPOS:START-->
 | Projeto | Descrição | Linguagem | Último push |
 |---|---|---|---|
-| [gtv-workers](https://github.com/dudu-martins/gtv-workers) | Stremio addon - Cloudflare Workers  | JavaScript | 2026-12-06 |
+| [gtube-workers](https://github.com/dudu-martins/gtube-workers) | — | JavaScript | 2026-12-07 |
+| [gtv-workers](https://github.com/dudu-martins/gtv-workers) | Stremio addon - Cloudflare Workers  | JavaScript | 2026-12-07 |
 | [lives-recorder](https://github.com/dudu-martins/lives-recorder) | — | Shell | 2026-12-03 |
 | [armariodecontos.github.io](https://github.com/dudu-martins/armariodecontos.github.io) | My personal blog | — | 2026-11-21 |
 | [gtv-site](https://github.com/dudu-martins/gtv-site) | Site de apresentação e documentação do addon G-TV para Stremio. | HTML | 2026-11-15 |
 | [brazilcam4-nuvio](https://github.com/dudu-martins/brazilcam4-nuvio) | Stremio/Nuvio addon  | JavaScript | 2026-10-27 |
-| [my-configs-general](https://github.com/dudu-martins/my-configs-general) | — | Shell | 2026-05-17 |
 <!--RECENT_REPOS:END-->
 
 ## 📊 Estatísticas
