@@ -24,8 +24,8 @@
 <!--RECENT_REPOS:START-->
 | Projeto | Descrição | Linguagem | Último push |
 |---|---|---|---|
+| [lives-recorder](https://github.com/dudu-martins/lives-recorder) | — | Shell | 2026-12-10 |
 | [gtv-workers](https://github.com/dudu-martins/gtv-workers) | Stremio addon - Cloudflare Workers  | JavaScript | 2026-12-07 |
-| [lives-recorder](https://github.com/dudu-martins/lives-recorder) | — | Shell | 2026-12-03 |
 | [my-configs-general](https://github.com/dudu-martins/my-configs-general) | — | Shell | 2026-05-17 |
 <!--RECENT_REPOS:END-->
 
